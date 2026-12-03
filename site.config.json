@@ -1,0 +1,16 @@
+{
+  "siteName": "SecondBrain Tools",
+  "tagline": "Independent, Privacy-First Calculators for International Travel, E-Commerce & US Homeowners",
+  "origin": "https://secondbrain.one",
+  "basePath": "/",
+  "contactEmail": "hello@secondbrain.one",
+  "lastVerifiedDate": "2026-12-03",
+  "tracking": {
+    "ga4MeasurementId": "",
+    "clarityProjectId": "",
+    "gscVerification": ""
+  },
+  "monetization": {
+    "adsensePublisherId": "ca-pub-2672836598884148"
+  }
+}
